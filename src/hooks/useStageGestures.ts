@@ -74,7 +74,12 @@ export function useStageGestures({ anyTap, onReveal, onSecret }: StageGestures) 
       }
       if ((event.target as Element).closest('button')) return;
 
-      const zone = event.clientX < CORNER.width && event.clientY < CORNER.height ? 'corner' : 'center';
+      // Measured from the stage, which may be scaled to fit the screen.
+      const stage = event.currentTarget.getBoundingClientRect();
+      const scale = stage.width / event.currentTarget.offsetWidth;
+      const x = (event.clientX - stage.left) / scale;
+      const y = (event.clientY - stage.top) / scale;
+      const zone = x < CORNER.width && y < CORNER.height ? 'corner' : 'center';
       const last = taps.current;
       const continues = last.zone === zone && event.timeStamp - last.at < TAP_GAP_MS;
       const count = continues ? last.count + 1 : 1;

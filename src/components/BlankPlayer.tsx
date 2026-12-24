@@ -11,7 +11,7 @@ export function BlankPlayer({ armed, waiting, onPlay }: BlankPlayerProps) {
   return (
     <div className="mx-auto flex h-full max-w-md flex-col px-8 pt-[max(calc(env(safe-area-inset-top)+1rem),2.5rem)] text-white">
       <div className="flex min-h-0 flex-1 items-center justify-center">
-        <div className="grid aspect-square w-[min(100%,42dvh)] place-items-center rounded-xl bg-[#17191f]">
+        <div className="grid aspect-square w-[min(100%,42cqh)] place-items-center rounded-xl bg-[#17191f]">
           <Music className="size-[30%] text-white/15" strokeWidth={1.4} aria-hidden />
         </div>
       </div>

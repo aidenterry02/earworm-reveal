@@ -98,6 +98,8 @@ export function nativeUrl(target: RevealTarget, platform: Platform): string {
 export function detectPlatform(): Platform {
   const agent = navigator.userAgent;
   if (/Android/i.test(agent)) return 'android';
+  // With "Desktop site" on, an Android phone claims to be a Linux computer.
+  if (/X11; Linux/.test(agent) && window.matchMedia('(pointer: coarse)').matches) return 'android';
   // iPadOS reports itself as a Mac, but no Mac has a touch screen.
   if (/iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1)) return 'ios';
   return 'other';

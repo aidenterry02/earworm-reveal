@@ -22,7 +22,7 @@ export function LockScreen({ armed }: { armed: boolean }) {
       <Lock className="mt-[max(calc(env(safe-area-inset-top)+0.5rem),2.25rem)] size-5" strokeWidth={2.2} aria-hidden />
       <div data-hold className="mt-5 px-6 text-center">
         <p className="text-[1.3rem] font-medium text-white/85">{date}</p>
-        <p className="mt-1 text-[clamp(5rem,25vw,7rem)] leading-none font-medium tracking-tight text-white/95 tabular-nums">
+        <p className="mt-1 text-[clamp(5rem,25cqw,7rem)] leading-none font-medium tracking-tight text-white/95 tabular-nums">
           {lockScreenTime(now)}
         </p>
       </div>

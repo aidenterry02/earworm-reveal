@@ -39,7 +39,7 @@ export function SettingsDrawer({ settings, onChange, onClose }: SettingsDrawerPr
         role="dialog"
         aria-modal
         aria-label="Settings"
-        className="drawer relative mx-auto flex max-h-[90dvh] w-full max-w-lg flex-col rounded-t-3xl bg-sheet"
+        className="drawer relative mx-auto flex max-h-[90cqh] w-full max-w-lg flex-col rounded-t-3xl bg-sheet"
       >
         <div className="flex items-center justify-between py-2 pr-2 pl-5">
           <h2 className="text-lg font-semibold">Settings</h2>

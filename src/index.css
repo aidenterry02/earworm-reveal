@@ -18,6 +18,10 @@
   #root {
     height: 100%;
   }
+  /* Sizes inside use cqw and cqh, so they follow the visible screen, not the browser's idea of it. */
+  #root {
+    container-type: size;
+  }
   body {
     position: fixed;
     inset: 0;
