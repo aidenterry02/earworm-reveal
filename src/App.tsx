@@ -1,14 +1,18 @@
-import { useCallback } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { DecoyStage } from './components/DecoyStage';
 import { EmbedPlayer } from './components/EmbedPlayer';
 import { SettingsDrawer } from './components/SettingsDrawer';
 import { StealthPanel } from './components/StealthPanel';
+import { useFacing } from './hooks/useFacing';
+import { useHandsFree } from './hooks/useHandsFree';
 import { goBack, openRoute, returnToDecoy, useHashRoute } from './hooks/useHashRoute';
 import { useReveal } from './hooks/useReveal';
 import { useStoredState } from './hooks/useStoredState';
 import { useWakeLock } from './hooks/useWakeLock';
 import { readPresets, readSettings } from './services/defaults';
+import { launch } from './services/youtubeLinks';
+import { loadPlayerApi } from './services/youtubePlayer';
 import type { QueuedSong } from './types';
 
 function readSong(saved: unknown): QueuedSong | null {
@@ -34,8 +38,46 @@ export function App() {
     onRevealed,
   });
 
+  const closeEmbedAndOpen = () => {
+    if (queued) launch(queued.target, 'web', onRevealed);
+    closeEmbed();
+  };
+
   const onDecoy = route === 'decoy';
-  useWakeLock(onDecoy && queued !== null);
+
+  const [lastHeard, setLastHeard] = useState<string | null>(null);
+  const handsFree = useHandsFree({
+    settings,
+    onReady: returnToDecoy,
+    onHeard: setLastHeard,
+    onSong: (song) => {
+      setQueued(song);
+      setLastSong({ label: song.label, target: song.target });
+    },
+  });
+  const listening = handsFree.state.status !== 'off';
+  const heardSong = queued?.handsFree ? queued : null;
+  const facing = useFacing(listening || heardSong !== null);
+
+  // With no touch allowed, the song has to play inside this page.
+  const playsItself = heardSong !== null && settings.heardAction !== 'touch';
+  const [turned, setTurned] = useState(false);
+  const [embedFailed, setEmbedFailed] = useState(false);
+  useEffect(() => {
+    setTurned(false);
+    setEmbedFailed(false);
+  }, [queued]);
+  useEffect(() => {
+    if (playsItself && onDecoy && (facing === 'up' || settings.heardAction === 'now')) setTurned(true);
+  }, [playsItself, onDecoy, facing, settings.heardAction]);
+
+  const embedsHeard = playsItself && heardSong.target.kind === 'video' && !embedFailed;
+  // Some songs refuse to play outside YouTube. Moving to YouTube's own page needs no touch either.
+  useEffect(() => {
+    if (playsItself && !embedsHeard && turned && facing !== 'down') launch(heardSong.target, 'web', onRevealed);
+  }, [playsItself, embedsHeard, turned, facing, heardSong, onRevealed]);
+
+  useWakeLock(listening || queued !== null);
 
   return (
     <>
@@ -43,10 +85,14 @@ export function App() {
         style={settings.decoyStyle}
         armed={queued !== null}
         waiting={waiting}
-        covered={!onDecoy || embed !== null}
-        onReveal={reveal}
+        covered={!onDecoy || embed !== null || (embedsHeard && turned)}
+        anyTap={heardSong !== null}
+        onReveal={playsItself ? () => setTurned(true) : reveal}
         // Rendering inside the tap lets the search field take focus and raise the keyboard.
-        onSecret={() => flushSync(() => openRoute('control'))}
+        onSecret={() => {
+          handsFree.stop();
+          flushSync(() => openRoute('control'));
+        }}
       />
       {!onDecoy && (
         <StealthPanel
@@ -64,10 +110,30 @@ export function App() {
           onClearQueue={() => setQueued(null)}
           onOpenSettings={() => openRoute('settings')}
           onClose={returnToDecoy}
+          handsFree={handsFree.state}
+          lastHeard={lastHeard}
+          onListen={() => {
+            setQueued(null);
+            void loadPlayerApi().catch(() => undefined);
+            void handsFree.start();
+          }}
         />
       )}
       {route === 'settings' && <SettingsDrawer settings={settings} onChange={setSettings} onClose={goBack} />}
-      {embed && <EmbedPlayer {...embed} onClose={closeEmbed} />}
+      {embed && <EmbedPlayer {...embed} playing onClose={closeEmbed} onFail={closeEmbedAndOpen} />}
+      {embedsHeard && heardSong.target.kind === 'video' && (
+        <EmbedPlayer
+          key={heardSong.target.videoId}
+          videoId={heardSong.target.videoId}
+          startSeconds={heardSong.target.startSeconds}
+          alternates={heardSong.alternates}
+          playing={turned}
+          onClose={onRevealed}
+          onFail={() => setEmbedFailed(true)}
+        />
+      )}
+      {/* Dark while face down, so no light shows at the edges. It also ignores touches from the table. */}
+      {facing === 'down' && <div className="fixed inset-0 z-40 touch-none bg-black" />}
     </>
   );
 }

@@ -1,0 +1,629 @@
+Bohemian Rhapsody|Queen
+We Will Rock You|Queen
+We Are the Champions|Queen
+Don't Stop Me Now|Queen
+Somebody to Love|Queen
+Another One Bites the Dust|Queen
+Radio Ga Ga|Queen
+I Want to Break Free|Queen
+Under Pressure|Queen
+Billie Jean|Michael Jackson
+Thriller|Michael Jackson
+Beat It|Michael Jackson
+Smooth Criminal|Michael Jackson
+Man in the Mirror|Michael Jackson
+Black or White|Michael Jackson
+Don't Stop 'Til You Get Enough|Michael Jackson
+Rock with You|Michael Jackson
+ABC|The Jackson 5
+I Want You Back|The Jackson 5
+Hey Jude|The Beatles
+Let It Be|The Beatles
+Yesterday|The Beatles
+Here Comes the Sun|The Beatles
+Come Together|The Beatles
+Twist and Shout|The Beatles
+Yellow Submarine|The Beatles
+Eleanor Rigby|The Beatles
+All You Need Is Love|The Beatles
+Blackbird|The Beatles
+I Want to Hold Your Hand|The Beatles
+Help!|The Beatles
+In My Life|The Beatles
+Imagine|John Lennon
+Hotel California|The Eagles
+Take It Easy|The Eagles
+Stairway to Heaven|Led Zeppelin
+Whole Lotta Love|Led Zeppelin
+Wonderwall|Oasis
+Don't Look Back in Anger|Oasis
+Champagne Supernova|Oasis
+Smells Like Teen Spirit|Nirvana
+Come as You Are|Nirvana
+Sweet Child O' Mine|Guns N' Roses
+Welcome to the Jungle|Guns N' Roses
+November Rain|Guns N' Roses
+Livin' on a Prayer|Bon Jovi
+It's My Life|Bon Jovi
+You Give Love a Bad Name|Bon Jovi
+Wanted Dead or Alive|Bon Jovi
+Don't Stop Believin'|Journey
+Any Way You Want It|Journey
+Africa|Toto
+Hold the Line|Toto
+Rosanna|Toto
+Mr. Brightside|The Killers
+Somebody Told Me|The Killers
+Human|The Killers
+Purple Rain|Prince
+When Doves Cry|Prince
+Kiss|Prince
+Little Red Corvette|Prince
+Dancing Queen|ABBA
+Mamma Mia|ABBA
+Take a Chance on Me|ABBA
+Waterloo|ABBA
+Gimme! Gimme! Gimme!|ABBA
+The Winner Takes It All|ABBA
+Fernando|ABBA
+Super Trouper|ABBA
+Sweet Caroline|Neil Diamond
+Piano Man|Billy Joel
+Uptown Girl|Billy Joel
+We Didn't Start the Fire|Billy Joel
+Vienna|Billy Joel
+Tiny Dancer|Elton John
+Rocket Man|Elton John
+Your Song|Elton John
+I'm Still Standing|Elton John
+Crocodile Rock|Elton John
+Candle in the Wind|Elton John
+Space Oddity|David Bowie
+Heroes|David Bowie
+Let's Dance|David Bowie
+Starman|David Bowie
+Life on Mars|David Bowie
+Every Breath You Take|The Police
+Roxanne|The Police
+Message in a Bottle|The Police
+Dreams|Fleetwood Mac
+Go Your Own Way|Fleetwood Mac
+Landslide|Fleetwood Mac
+The Chain|Fleetwood Mac
+Everywhere|Fleetwood Mac
+Born to Run|Bruce Springsteen
+Dancing in the Dark|Bruce Springsteen
+Born in the U.S.A.|Bruce Springsteen
+Summer of '69|Bryan Adams
+Free Fallin'|Tom Petty
+American Pie|Don McLean
+Like a Rolling Stone|Bob Dylan
+Knockin' on Heaven's Door|Bob Dylan
+Hallelujah|Leonard Cohen
+The Sound of Silence|Simon and Garfunkel
+Mrs. Robinson|Simon and Garfunkel
+Bridge over Troubled Water|Simon and Garfunkel
+You Can Call Me Al|Paul Simon
+Paint It Black|The Rolling Stones
+Satisfaction|The Rolling Stones
+Start Me Up|The Rolling Stones
+Angie|The Rolling Stones
+Sympathy for the Devil|The Rolling Stones
+Wild Horses|The Rolling Stones
+Gimme Shelter|The Rolling Stones
+Light My Fire|The Doors
+Riders on the Storm|The Doors
+Purple Haze|Jimi Hendrix
+All Along the Watchtower|Jimi Hendrix
+Back in Black|AC/DC
+Highway to Hell|AC/DC
+Thunderstruck|AC/DC
+You Shook Me All Night Long|AC/DC
+Enter Sandman|Metallica
+Nothing Else Matters|Metallica
+Master of Puppets|Metallica
+Iron Man|Black Sabbath
+Paranoid|Black Sabbath
+Dream On|Aerosmith
+I Don't Want to Miss a Thing|Aerosmith
+Walk This Way|Aerosmith
+Eye of the Tiger|Survivor
+The Final Countdown|Europe
+Take On Me|a-ha
+Sweet Dreams|Eurythmics
+Here Comes the Rain Again|Eurythmics
+Wake Me Up Before You Go-Go|Wham!
+Last Christmas|Wham!
+Careless Whisper|George Michael
+Faith|George Michael
+Girls Just Want to Have Fun|Cyndi Lauper
+Time After Time|Cyndi Lauper
+True Colors|Cyndi Lauper
+Like a Prayer|Madonna
+Material Girl|Madonna
+Vogue|Madonna
+Like a Virgin|Madonna
+Hung Up|Madonna
+I Wanna Dance with Somebody|Whitney Houston
+I Will Always Love You|Whitney Houston
+Greatest Love of All|Whitney Houston
+Never Gonna Give You Up|Rick Astley
+Total Eclipse of the Heart|Bonnie Tyler
+Holding Out for a Hero|Bonnie Tyler
+Footloose|Kenny Loggins
+Danger Zone|Kenny Loggins
+Don't You Forget About Me|Simple Minds
+Tainted Love|Soft Cell
+Blue Monday|New Order
+Just Can't Get Enough|Depeche Mode
+Personal Jesus|Depeche Mode
+Enjoy the Silence|Depeche Mode
+Friday I'm in Love|The Cure
+Just Like Heaven|The Cure
+Boys Don't Cry|The Cure
+With or Without You|U2
+One|U2
+Beautiful Day|U2
+Where the Streets Have No Name|U2
+In the Air Tonight|Phil Collins
+Another Day in Paradise|Phil Collins
+You'll Be in My Heart|Phil Collins
+Jump|Van Halen
+Come On Eileen|Dexys Midnight Runners
+Walking on Sunshine|Katrina and the Waves
+What's Love Got to Do with It|Tina Turner
+The Best|Tina Turner
+Proud Mary|Tina Turner
+Respect|Aretha Franklin
+Think|Aretha Franklin
+Superstition|Stevie Wonder
+Isn't She Lovely|Stevie Wonder
+Signed, Sealed, Delivered|Stevie Wonder
+I Just Called to Say I Love You|Stevie Wonder
+Ain't No Mountain High Enough|Marvin Gaye
+Let's Get It On|Marvin Gaye
+Sexual Healing|Marvin Gaye
+What's Going On|Marvin Gaye
+My Girl|The Temptations
+Stand by Me|Ben E. King
+What a Wonderful World|Louis Armstrong
+At Last|Etta James
+Feeling Good|Nina Simone
+Fly Me to the Moon|Frank Sinatra
+My Way|Frank Sinatra
+New York, New York|Frank Sinatra
+Can't Help Falling in Love|Elvis Presley
+Jailhouse Rock|Elvis Presley
+Suspicious Minds|Elvis Presley
+Hound Dog|Elvis Presley
+Ring of Fire|Johnny Cash
+Hurt|Johnny Cash
+Folsom Prison Blues|Johnny Cash
+Jolene|Dolly Parton
+9 to 5|Dolly Parton
+Islands in the Stream|Dolly Parton
+Take Me Home, Country Roads|John Denver
+Friends in Low Places|Garth Brooks
+Tennessee Whiskey|Chris Stapleton
+Before He Cheats|Carrie Underwood
+Man! I Feel Like a Woman!|Shania Twain
+You're Still the One|Shania Twain
+Good Vibrations|The Beach Boys
+Wouldn't It Be Nice|The Beach Boys
+God Only Knows|The Beach Boys
+Unchained Melody|The Righteous Brothers
+Brown Eyed Girl|Van Morrison
+Moondance|Van Morrison
+Fortunate Son|Creedence Clearwater Revival
+Bad Moon Rising|Creedence Clearwater Revival
+Have You Ever Seen the Rain|Creedence Clearwater Revival
+Sweet Home Alabama|Lynyrd Skynyrd
+Free Bird|Lynyrd Skynyrd
+Carry On Wayward Son|Kansas
+Dust in the Wind|Kansas
+More Than a Feeling|Boston
+Wish You Were Here|Pink Floyd
+Comfortably Numb|Pink Floyd
+Another Brick in the Wall|Pink Floyd
+Money|Pink Floyd
+Time|Pink Floyd
+September|Earth, Wind and Fire
+Stayin' Alive|Bee Gees
+How Deep Is Your Love|Bee Gees
+I Will Survive|Gloria Gaynor
+Y.M.C.A.|Village People
+Le Freak|Chic
+Hot Stuff|Donna Summer
+Three Little Birds|Bob Marley
+No Woman, No Cry|Bob Marley
+One Love|Bob Marley
+Is This Love|Bob Marley
+Redemption Song|Bob Marley
+Red Red Wine|UB40
+Lean on Me|Bill Withers
+Ain't No Sunshine|Bill Withers
+Lovely Day|Bill Withers
+Let's Stay Together|Al Green
+I Heard It Through the Grapevine|Marvin Gaye
+Sittin' on the Dock of the Bay|Otis Redding
+You've Got a Friend|James Taylor
+Fast Car|Tracy Chapman
+Torn|Natalie Imbruglia
+Creep|Radiohead
+Karma Police|Radiohead
+No Surprises|Radiohead
+Losing My Religion|R.E.M.
+Everybody Hurts|R.E.M.
+Zombie|The Cranberries
+Linger|The Cranberries
+Black Hole Sun|Soundgarden
+Alive|Pearl Jam
+Black|Pearl Jam
+Under the Bridge|Red Hot Chili Peppers
+Californication|Red Hot Chili Peppers
+Scar Tissue|Red Hot Chili Peppers
+Can't Stop|Red Hot Chili Peppers
+Snow|Red Hot Chili Peppers
+Basket Case|Green Day
+Boulevard of Broken Dreams|Green Day
+Wake Me Up When September Ends|Green Day
+American Idiot|Green Day
+Good Riddance|Green Day
+All the Small Things|Blink-182
+I Miss You|Blink-182
+In the End|Linkin Park
+Numb|Linkin Park
+Iris|Goo Goo Dolls
+Wonderful Tonight|Eric Clapton
+Tears in Heaven|Eric Clapton
+Layla|Eric Clapton
+Bitter Sweet Symphony|The Verve
+Song 2|Blur
+Common People|Pulp
+Wannabe|Spice Girls
+I Want It That Way|Backstreet Boys
+Everybody|Backstreet Boys
+As Long as You Love Me|Backstreet Boys
+Bye Bye Bye|NSYNC
+It's Gonna Be Me|NSYNC
+Baby One More Time|Britney Spears
+Toxic|Britney Spears
+Oops I Did It Again|Britney Spears
+Womanizer|Britney Spears
+Gimme More|Britney Spears
+Genie in a Bottle|Christina Aguilera
+Beautiful|Christina Aguilera
+My Heart Will Go On|Celine Dion
+The Power of Love|Celine Dion
+All I Want for Christmas Is You|Mariah Carey
+Hero|Mariah Carey
+We Belong Together|Mariah Carey
+Fantasy|Mariah Carey
+No Scrubs|TLC
+Waterfalls|TLC
+Say My Name|Destiny's Child
+Survivor|Destiny's Child
+Crazy in Love|Beyoncé
+Halo|Beyoncé
+Single Ladies|Beyoncé
+Irreplaceable|Beyoncé
+Love on Top|Beyoncé
+Cuff It|Beyoncé
+Texas Hold 'Em|Beyoncé
+If I Were a Boy|Beyoncé
+Umbrella|Rihanna
+Diamonds|Rihanna
+We Found Love|Rihanna
+Don't Stop the Music|Rihanna
+Only Girl|Rihanna
+Stay|Rihanna
+Work|Rihanna
+Hey Ya!|OutKast
+Ms. Jackson|OutKast
+Gold Digger|Kanye West
+Stronger|Kanye West
+Heartless|Kanye West
+Empire State of Mind|Jay-Z
+99 Problems|Jay-Z
+Lose Yourself|Eminem
+Stan|Eminem
+Without Me|Eminem
+The Real Slim Shady|Eminem
+Love the Way You Lie|Eminem
+Mockingbird|Eminem
+In Da Club|50 Cent
+Candy Shop|50 Cent
+Juicy|The Notorious B.I.G.
+Hypnotize|The Notorious B.I.G.
+California Love|Tupac
+Changes|Tupac
+Still D.R.E.|Dr. Dre
+Gin and Juice|Snoop Dogg
+Drop It Like It's Hot|Snoop Dogg
+Gangsta's Paradise|Coolio
+Ice Ice Baby|Vanilla Ice
+U Can't Touch This|MC Hammer
+Jump Around|House of Pain
+Killing Me Softly|Fugees
+No Diggity|Blackstreet
+Yeah!|Usher
+Burn|Usher
+Ignition|R. Kelly
+Hot in Herre|Nelly
+Dilemma|Nelly
+Low|Flo Rida
+Get Lucky|Daft Punk
+One More Time|Daft Punk
+Around the World|Daft Punk
+Sandstorm|Darude
+Blue|Eiffel 65
+What Is Love|Haddaway
+Rhythm Is a Dancer|Snap!
+Barbie Girl|Aqua
+Macarena|Los del Rio
+Livin' la Vida Loca|Ricky Martin
+Smooth|Santana
+Hips Don't Lie|Shakira
+Waka Waka|Shakira
+Whenever, Wherever|Shakira
+Despacito|Luis Fonsi
+Gasolina|Daddy Yankee
+Danza Kuduro|Don Omar
+Gangnam Style|Psy
+Dynamite|BTS
+Butter|BTS
+Golden|Huntrix
+APT.|Rosé and Bruno Mars
+Viva la Vida|Coldplay
+Yellow|Coldplay
+Fix You|Coldplay
+The Scientist|Coldplay
+Clocks|Coldplay
+Paradise|Coldplay
+A Sky Full of Stars|Coldplay
+Chasing Cars|Snow Patrol
+Hey There Delilah|Plain White T's
+How to Save a Life|The Fray
+You're Beautiful|James Blunt
+Use Somebody|Kings of Leon
+Sex on Fire|Kings of Leon
+Seven Nation Army|The White Stripes
+Last Nite|The Strokes
+Feel Good Inc.|Gorillaz
+Clint Eastwood|Gorillaz
+Do I Wanna Know?|Arctic Monkeys
+I Wanna Be Yours|Arctic Monkeys
+505|Arctic Monkeys
+Pumped Up Kicks|Foster the People
+Take Me Out|Franz Ferdinand
+Everlong|Foo Fighters
+Best of You|Foo Fighters
+Learn to Fly|Foo Fighters
+Bring Me to Life|Evanescence
+My Immortal|Evanescence
+Welcome to the Black Parade|My Chemical Romance
+Helena|My Chemical Romance
+Sugar, We're Goin Down|Fall Out Boy
+I Write Sins Not Tragedies|Panic! at the Disco
+High Hopes|Panic! at the Disco
+Misery Business|Paramore
+Still Into You|Paramore
+Stressed Out|Twenty One Pilots
+Ride|Twenty One Pilots
+Radioactive|Imagine Dragons
+Believer|Imagine Dragons
+Thunder|Imagine Dragons
+Demons|Imagine Dragons
+Pompeii|Bastille
+Ho Hey|The Lumineers
+Riptide|Vance Joy
+Take Me to Church|Hozier
+Too Sweet|Hozier
+Somebody That I Used to Know|Gotye
+Moves Like Jagger|Maroon 5
+Sugar|Maroon 5
+She Will Be Loved|Maroon 5
+This Love|Maroon 5
+Memories|Maroon 5
+Hey, Soul Sister|Train
+Drops of Jupiter|Train
+Counting Stars|OneRepublic
+Apologize|OneRepublic
+I'm Yours|Jason Mraz
+Rolling in the Deep|Adele
+Someone Like You|Adele
+Hello|Adele
+Set Fire to the Rain|Adele
+Easy on Me|Adele
+Skyfall|Adele
+When We Were Young|Adele
+Rehab|Amy Winehouse
+Back to Black|Amy Winehouse
+Valerie|Amy Winehouse
+Shape of You|Ed Sheeran
+Perfect|Ed Sheeran
+Thinking Out Loud|Ed Sheeran
+Photograph|Ed Sheeran
+Castle on the Hill|Ed Sheeran
+Bad Habits|Ed Sheeran
+Uptown Funk|Bruno Mars
+Just the Way You Are|Bruno Mars
+Grenade|Bruno Mars
+When I Was Your Man|Bruno Mars
+Locked Out of Heaven|Bruno Mars
+24K Magic|Bruno Mars
+Leave the Door Open|Silk Sonic
+Die with a Smile|Lady Gaga and Bruno Mars
+Bad Romance|Lady Gaga
+Poker Face|Lady Gaga
+Just Dance|Lady Gaga
+Shallow|Lady Gaga
+Paparazzi|Lady Gaga
+Abracadabra|Lady Gaga
+Firework|Katy Perry
+Roar|Katy Perry
+Teenage Dream|Katy Perry
+California Gurls|Katy Perry
+Hot n Cold|Katy Perry
+Dark Horse|Katy Perry
+Tik Tok|Kesha
+Party in the U.S.A.|Miley Cyrus
+Wrecking Ball|Miley Cyrus
+Flowers|Miley Cyrus
+The Climb|Miley Cyrus
+Shake It Off|Taylor Swift
+Love Story|Taylor Swift
+Blank Space|Taylor Swift
+Anti-Hero|Taylor Swift
+Cruel Summer|Taylor Swift
+You Belong with Me|Taylor Swift
+Style|Taylor Swift
+Cardigan|Taylor Swift
+All Too Well|Taylor Swift
+Bad Blood|Taylor Swift
+Karma|Taylor Swift
+Fortnight|Taylor Swift
+Baby|Justin Bieber
+Sorry|Justin Bieber
+Love Yourself|Justin Bieber
+Peaches|Justin Bieber
+What Makes You Beautiful|One Direction
+Story of My Life|One Direction
+Night Changes|One Direction
+As It Was|Harry Styles
+Watermelon Sugar|Harry Styles
+Sign of the Times|Harry Styles
+Someone You Loved|Lewis Capaldi
+Stay with Me|Sam Smith
+All of Me|John Legend
+Say You Won't Let Go|James Arthur
+Let Her Go|Passenger
+Let It Go|Idina Menzel
+Happy|Pharrell Williams
+Blurred Lines|Robin Thicke
+Can't Stop the Feeling|Justin Timberlake
+Cry Me a River|Justin Timberlake
+SexyBack|Justin Timberlake
+Mirrors|Justin Timberlake
+I Gotta Feeling|The Black Eyed Peas
+Where Is the Love?|The Black Eyed Peas
+Closer|The Chainsmokers
+Don't Let Me Down|The Chainsmokers
+Wake Me Up|Avicii
+Levels|Avicii
+Titanium|David Guetta
+Cheap Thrills|Sia
+Chandelier|Sia
+Royals|Lorde
+Green Light|Lorde
+Blinding Lights|The Weeknd
+Starboy|The Weeknd
+Save Your Tears|The Weeknd
+The Hills|The Weeknd
+Can't Feel My Face|The Weeknd
+Old Town Road|Lil Nas X
+Industry Baby|Lil Nas X
+Sunflower|Post Malone
+Circles|Post Malone
+Rockstar|Post Malone
+Congratulations|Post Malone
+Hotline Bling|Drake
+God's Plan|Drake
+One Dance|Drake
+Passionfruit|Drake
+Humble|Kendrick Lamar
+Not Like Us|Kendrick Lamar
+Luther|Kendrick Lamar
+All the Stars|Kendrick Lamar
+Sicko Mode|Travis Scott
+Goosebumps|Travis Scott
+Super Bass|Nicki Minaj
+Starships|Nicki Minaj
+Bodak Yellow|Cardi B
+WAP|Cardi B
+Bad Guy|Billie Eilish
+Ocean Eyes|Billie Eilish
+Birds of a Feather|Billie Eilish
+What Was I Made For?|Billie Eilish
+Lovely|Billie Eilish
+Thank U, Next|Ariana Grande
+7 Rings|Ariana Grande
+Problem|Ariana Grande
+Into You|Ariana Grande
+We Can't Be Friends|Ariana Grande
+Levitating|Dua Lipa
+Don't Start Now|Dua Lipa
+New Rules|Dua Lipa
+Houdini|Dua Lipa
+Drivers License|Olivia Rodrigo
+Good 4 U|Olivia Rodrigo
+Vampire|Olivia Rodrigo
+Deja Vu|Olivia Rodrigo
+Espresso|Sabrina Carpenter
+Please Please Please|Sabrina Carpenter
+Taste|Sabrina Carpenter
+Manchild|Sabrina Carpenter
+Pink Pony Club|Chappell Roan
+Good Luck, Babe!|Chappell Roan
+Hot to Go!|Chappell Roan
+Say So|Doja Cat
+Kiss Me More|Doja Cat
+Paint the Town Red|Doja Cat
+About Damn Time|Lizzo
+Truth Hurts|Lizzo
+Good as Hell|Lizzo
+Kill Bill|SZA
+Snooze|SZA
+Heat Waves|Glass Animals
+Beautiful Things|Benson Boone
+Lose Control|Teddy Swims
+Stick Season|Noah Kahan
+A Bar Song|Shaboozey
+I Had Some Help|Morgan Wallen
+Last Night|Morgan Wallen
+Ordinary|Alex Warren
+Messy|Lola Young
+Summertime Sadness|Lana Del Rey
+Video Games|Lana Del Rey
+Young and Beautiful|Lana Del Rey
+Unwritten|Natasha Bedingfield
+A Thousand Miles|Vanessa Carlton
+Complicated|Avril Lavigne
+Sk8er Boi|Avril Lavigne
+Since U Been Gone|Kelly Clarkson
+Stronger|Kelly Clarkson
+Because of You|Kelly Clarkson
+Murder on the Dancefloor|Sophie Ellis-Bextor
+Can't Get You Out of My Head|Kylie Minogue
+Angels|Robbie Williams
+Dancing On My Own|Robyn
+Mr. Blue Sky|Electric Light Orchestra
+Hooked on a Feeling|Blue Swede
+Build Me Up Buttercup|The Foundations
+I'm a Believer|The Monkees
+All Star|Smash Mouth
+Semi-Charmed Life|Third Eye Blind
+Closing Time|Semisonic
+Teenage Dirtbag|Wheatus
+Stacy's Mom|Fountains of Wayne
+I Believe in a Thing Called Love|The Darkness
+Photograph|Nickelback
+How You Remind Me|Nickelback
+Happy Birthday|Stevie Wonder
+Twinkle, Twinkle, Little Star|Super Simple Songs
+Baby Shark|Pinkfong
+Jingle Bells|Frank Sinatra
+Rockin' Around the Christmas Tree|Brenda Lee
+Singin' in the Rain|Gene Kelly
+Over the Rainbow|Judy Garland
+Can You Feel the Love Tonight|Elton John
+Hakuna Matata|The Lion King
+We Don't Talk About Bruno|Encanto
+A Whole New World|Aladdin
+My Favorite Things|Julie Andrews
+Time of My Life|Bill Medley
+(Everything I Do) I Do It for You|Bryan Adams
+Kiss from a Rose|Seal
+Wind Beneath My Wings|Bette Midler
+You Raise Me Up|Josh Groban
+Hero|Enrique Iglesias

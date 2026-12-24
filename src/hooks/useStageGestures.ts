@@ -8,6 +8,8 @@ const TAP_GAP_MS = 450;
 const CORNER = { width: 110, height: 130 };
 
 interface StageGestures {
+  /** Makes a single tap anywhere reveal the song, for a spectator who picks the phone up. */
+  anyTap: boolean;
   /** Double-tap in the middle, or swipe up. */
   onReveal: () => void;
   /** Triple-tap top left, or hold anything marked `data-hold`. */
@@ -18,7 +20,7 @@ interface StageGestures {
  * Reads the hidden gestures on the decoy screen. Taps are counted on `click`, the last
  * event of a tap, so nothing lands on the panel that opens underneath the finger.
  */
-export function useStageGestures({ onReveal, onSecret }: StageGestures) {
+export function useStageGestures({ anyTap, onReveal, onSecret }: StageGestures) {
   const press = useRef<{ x: number; y: number; at: number } | null>(null);
   const holdTimer = useRef<number | undefined>(undefined);
   const ignoreClick = useRef(false);
@@ -81,7 +83,7 @@ export function useStageGestures({ onReveal, onSecret }: StageGestures) {
       if (zone === 'corner' && count === 3) {
         taps.current.count = 0;
         onSecret();
-      } else if (zone === 'center' && count === 2) {
+      } else if (zone === 'center' && (anyTap || count === 2)) {
         taps.current.count = 0;
         onReveal();
       }

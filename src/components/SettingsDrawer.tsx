@@ -2,7 +2,7 @@ import { Eye, EyeOff, X } from 'lucide-react';
 import { useState } from 'react';
 import { MAX_START_SECONDS } from '../services/defaults';
 import { launch } from '../services/youtubeLinks';
-import type { LinkStrategy, Settings } from '../types';
+import type { HeardAction, LinkStrategy, Settings } from '../types';
 import { ChoiceGroup } from './ChoiceGroup';
 import { IconButton } from './IconButton';
 import { StartTimeInput } from './StartTimeInput';
@@ -11,6 +11,12 @@ const LINK_HINTS: Record<LinkStrategy, string> = {
   native: 'Opens the YouTube app, or the website if the app is missing. iPhones may ask “Open in YouTube?” first.',
   web: 'Opens a normal YouTube link. Most phones hand it to the app without asking.',
   embed: 'Plays inside this page. Some music videos only play on YouTube itself.',
+};
+
+const HEARD_HINTS: Record<HeardAction, string> = {
+  turn: 'The video starts inside this page as the phone is turned face up. Nobody touches the screen.',
+  now: 'The song starts while the phone is still face down.',
+  touch: 'One tap anywhere opens it the way you chose under “Open songs in”. Phones only open the YouTube app after a touch.',
 };
 
 const TEST_VIDEO_ID = 'FTQbiNvZqaY';
@@ -116,6 +122,34 @@ export function SettingsDrawer({ settings, onChange, onClose }: SettingsDrawerPr
               Open a test song
             </button>
           )}
+
+          <ChoiceGroup
+            name="heard"
+            legend="When it hears the song"
+            value={settings.heardAction}
+            onChange={(heardAction) => change({ heardAction })}
+            hint={HEARD_HINTS[settings.heardAction]}
+            choices={[
+              { value: 'turn', label: 'Play when turned over' },
+              { value: 'now', label: 'Play right away' },
+              { value: 'touch', label: 'Wait for a touch' },
+            ]}
+          />
+
+          <div>
+            <label htmlFor="question">Your own question (optional)</label>
+            <input
+              id="question"
+              value={settings.question}
+              onChange={(event) => change({ question: event.target.value })}
+              autoComplete="off"
+              className="mt-2 h-12 w-full rounded-xl bg-raised px-4 text-base outline-none"
+            />
+            <p className="mt-2 text-sm text-dim">
+              The answer to this question is taken as the song. “What's the song?”, “What did you write down?” and “What
+              is it?” already work.
+            </p>
+          </div>
 
           <div>
             <label htmlFor="api-key">YouTube API key (optional)</label>

@@ -8,13 +8,14 @@ interface DecoyStageProps {
   armed: boolean;
   waiting: boolean;
   covered: boolean;
+  anyTap: boolean;
   onReveal: () => void;
   onSecret: () => void;
 }
 
 /** What the spectator sees. It stays in place under the panel, so closing the panel is instant. */
-export function DecoyStage({ style, armed, waiting, covered, onReveal, onSecret }: DecoyStageProps) {
-  const gestures = useStageGestures({ onReveal, onSecret });
+export function DecoyStage({ style, armed, waiting, covered, anyTap, onReveal, onSecret }: DecoyStageProps) {
+  const gestures = useStageGestures({ anyTap, onReveal, onSecret });
   return (
     <main data-stage inert={covered} className="h-full touch-none bg-night" {...gestures}>
       {style === 'lock' ? (

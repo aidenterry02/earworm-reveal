@@ -1,5 +1,6 @@
-import { ArrowLeft, Link2, ListVideo, LoaderCircle, Mic, Settings2, X } from 'lucide-react';
+import { ArrowLeft, Ear, Link2, ListVideo, LoaderCircle, Mic, Settings2, X } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import type { HandsFreeState } from '../hooks/useHandsFree';
 import { useSongSearch } from '../hooks/useSongSearch';
 import { useSpeech } from '../hooks/useSpeech';
 import { MAX_PRESETS } from '../services/defaults';
@@ -24,6 +25,9 @@ interface StealthPanelProps {
   onClearQueue: () => void;
   onOpenSettings: () => void;
   onClose: () => void;
+  handsFree: HandsFreeState;
+  lastHeard: string | null;
+  onListen: () => void;
 }
 
 export function StealthPanel(props: StealthPanelProps) {
@@ -196,6 +200,20 @@ export function StealthPanel(props: StealthPanelProps) {
 
           {state.status === 'idle' && !link && (
             <>
+              {props.handsFree.status === 'off' && props.handsFree.problem && <Notice>{props.handsFree.problem}</Notice>}
+              <ActionRow
+                icon={
+                  props.handsFree.status === 'preparing' ? (
+                    <LoaderCircle className="size-5 animate-spin" aria-hidden />
+                  ) : (
+                    <Ear className="size-5" aria-hidden />
+                  )
+                }
+                label={props.handsFree.status === 'preparing' ? 'Getting ready to listen' : 'Listen for the song'}
+                detail={listenDetail(props.handsFree, props.lastHeard)}
+                disabled={props.handsFree.status === 'preparing'}
+                onClick={props.onListen}
+              />
               {!queued && lastSong && (
                 <ActionRow
                   icon={<ListVideo className="size-5" aria-hidden />}
@@ -217,6 +235,14 @@ export function StealthPanel(props: StealthPanelProps) {
   );
 }
 
+function listenDetail(handsFree: HandsFreeState, lastHeard: string | null): string {
+  if (handsFree.status === 'preparing') {
+    const percent = Math.round(handsFree.fraction * 100);
+    return percent < 100 ? `Loading, ${percent}%` : 'Almost there';
+  }
+  return lastHeard ? `Last heard “${lastHeard}”` : 'Lay the phone face down, then ask';
+}
+
 function Notice({ children }: { children: ReactNode }) {
   return <p className="px-1 py-3 text-sm text-warn">{children}</p>;
 }
@@ -225,13 +251,15 @@ interface ActionRowProps {
   icon: ReactNode;
   label: string;
   detail: string;
+  disabled?: boolean;
   onClick: () => void;
 }
 
-function ActionRow({ icon, label, detail, onClick }: ActionRowProps) {
+function ActionRow({ icon, label, detail, disabled, onClick }: ActionRowProps) {
   return (
     <button
       type="button"
+      disabled={disabled}
       onClick={onClick}
       className="my-1 flex min-h-14 w-full items-center gap-3 rounded-lg px-1 text-left active:bg-raised"
     >

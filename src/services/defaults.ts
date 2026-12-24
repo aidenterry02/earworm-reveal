@@ -9,6 +9,8 @@ export const DEFAULT_SETTINGS: Settings = {
   decoyStyle: 'lock',
   delaySeconds: 0,
   apiKey: '',
+  heardAction: 'turn',
+  question: '',
 };
 
 const starter = (videoId: string, label: string): Preset => ({ id: videoId, videoId, label, startSeconds: 60 });
@@ -38,6 +40,8 @@ export function readSettings(saved: unknown): Settings {
     decoyStyle: pick(['lock', 'player'] as const, value.decoyStyle, DEFAULT_SETTINGS.decoyStyle),
     delaySeconds: pick([0, 2, 4] as const, value.delaySeconds, DEFAULT_SETTINGS.delaySeconds),
     apiKey: typeof value.apiKey === 'string' ? value.apiKey : '',
+    heardAction: pick(['turn', 'now', 'touch'] as const, value.heardAction, DEFAULT_SETTINGS.heardAction),
+    question: typeof value.question === 'string' ? value.question : '',
   };
 }
 
