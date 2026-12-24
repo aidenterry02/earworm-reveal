@@ -12,7 +12,7 @@ export type ToWorker =
 export type FromWorker =
   | { type: 'progress'; fraction: number }
   | { type: 'ready' }
-  | { type: 'heard'; heard: Heard }
+  | { type: 'heard'; heard: Heard; seconds: number }
   | { type: 'failed'; message: string };
 
 const CACHE = 'earworm-reveal-speech-1';
@@ -110,7 +110,9 @@ async function drain(): Promise<void> {
   if (busy || !recognizer) return;
   busy = true;
   for (let phrase = waiting.shift(); phrase; phrase = waiting.shift()) {
-    scope.postMessage({ type: 'heard', heard: await listen(recognizer, phrase) });
+    const began = performance.now();
+    const heard = await listen(recognizer, phrase);
+    scope.postMessage({ type: 'heard', heard, seconds: (performance.now() - began) / 1000 });
   }
   busy = false;
 }

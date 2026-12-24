@@ -180,7 +180,7 @@ export function SettingsDrawer({ settings, onChange, onClose }: SettingsDrawerPr
             <h3 className="mb-1 text-base text-ink">Gestures</h3>
             <p>Triple-tap the top left corner, or hold the clock or bottom bar, to choose a song.</p>
             <p className="mt-1">Double-tap the middle, swipe up, or tap Play to reveal it.</p>
-            <p className="mt-1">The bottom bar turns bright when a song is ready.</p>
+            <p className="mt-1">The bottom bar is short while it listens and bright when a song is ready.</p>
           </div>
         </div>
       </div>

@@ -1,4 +1,4 @@
-import { ArrowLeft, Ear, Link2, ListVideo, LoaderCircle, Mic, Settings2, X } from 'lucide-react';
+import { ArrowLeft, AudioLines, Ear, Link2, ListVideo, LoaderCircle, Mic, Settings2, X } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { HandsFreeState } from '../hooks/useHandsFree';
 import { useSongSearch } from '../hooks/useSongSearch';
@@ -28,6 +28,7 @@ interface StealthPanelProps {
   handsFree: HandsFreeState;
   lastHeard: string | null;
   onListen: () => void;
+  onPractice: () => void;
 }
 
 export function StealthPanel(props: StealthPanelProps) {
@@ -213,6 +214,13 @@ export function StealthPanel(props: StealthPanelProps) {
                 detail={listenDetail(props.handsFree, props.lastHeard)}
                 disabled={props.handsFree.status === 'preparing'}
                 onClick={props.onListen}
+              />
+              <ActionRow
+                icon={<AudioLines className="size-5" aria-hidden />}
+                label="Practice"
+                detail="See what it hears as you talk"
+                disabled={props.handsFree.status === 'preparing'}
+                onClick={props.onPractice}
               />
               {!queued && lastSong && (
                 <ActionRow

@@ -1,6 +1,6 @@
 import { Camera, Flashlight, Lock } from 'lucide-react';
 import { useClock } from '../hooks/useClock';
-import { HomeBar } from './HomeBar';
+import { HomeBar, type Signal } from './HomeBar';
 
 function lockScreenTime(now: Date): string {
   // Lock screens show 9:41, never 9:41 AM.
@@ -12,7 +12,7 @@ function lockScreenTime(now: Date): string {
     .trim();
 }
 
-export function LockScreen({ armed }: { armed: boolean }) {
+export function LockScreen({ signal }: { signal: Signal }) {
   const now = useClock();
   const date = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(now);
   const shortcut = 'grid size-12 place-items-center rounded-full bg-white/10 text-white/90';
@@ -34,7 +34,7 @@ export function LockScreen({ armed }: { armed: boolean }) {
           <Camera className="size-5.5" />
         </div>
       </div>
-      <HomeBar armed={armed} />
+      <HomeBar signal={signal} />
     </div>
   );
 }

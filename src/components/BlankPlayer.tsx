@@ -1,13 +1,13 @@
 import { LoaderCircle, Music, Play, SkipBack, SkipForward, Volume1, Volume2 } from 'lucide-react';
-import { HomeBar } from './HomeBar';
+import { HomeBar, type Signal } from './HomeBar';
 
 interface BlankPlayerProps {
-  armed: boolean;
+  signal: Signal;
   waiting: boolean;
   onPlay: () => void;
 }
 
-export function BlankPlayer({ armed, waiting, onPlay }: BlankPlayerProps) {
+export function BlankPlayer({ signal, waiting, onPlay }: BlankPlayerProps) {
   return (
     <div className="mx-auto flex h-full max-w-md flex-col px-8 pt-[max(calc(env(safe-area-inset-top)+1rem),2.5rem)] text-white">
       <div className="flex min-h-0 flex-1 items-center justify-center">
@@ -47,7 +47,7 @@ export function BlankPlayer({ armed, waiting, onPlay }: BlankPlayerProps) {
         </div>
         <Volume2 className="size-4.5" />
       </div>
-      <HomeBar armed={armed} />
+      <HomeBar signal={signal} />
     </div>
   );
 }

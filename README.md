@@ -29,7 +29,8 @@ Settings has three choices for what happens when it hears the song. **Play when 
 - Speech is recognized on the phone and never uploaded. Only the song name is sent, to the search service.
 - The first use downloads about 45 MB. Do it on Wi-Fi before the show.
 - Turn the media volume up. Phones show a small microphone mark while it listens, and it goes away once the song is heard.
-- To rehearse, open the hidden search again. It shows the last thing it heard.
+- **Practice** in the hidden search shows a sound meter, each thing it hears and the song it picks.
+- On the decoy, the bar at the bottom edge is short while it listens and long and bright once it has the song.
 
 Before a show:
 

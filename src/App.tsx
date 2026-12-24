@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { DecoyStage } from './components/DecoyStage';
 import { EmbedPlayer } from './components/EmbedPlayer';
+import { PracticeScreen } from './components/PracticeScreen';
 import { SettingsDrawer } from './components/SettingsDrawer';
 import { StealthPanel } from './components/StealthPanel';
 import { useFacing } from './hooks/useFacing';
@@ -45,17 +46,26 @@ export function App() {
 
   const onDecoy = route === 'decoy';
 
-  const [lastHeard, setLastHeard] = useState<string | null>(null);
   const handsFree = useHandsFree({
     settings,
     onReady: returnToDecoy,
-    onHeard: setLastHeard,
     onSong: (song) => {
       setQueued(song);
       setLastSong({ label: song.label, target: song.target });
     },
   });
   const listening = handsFree.state.status !== 'off';
+  const [showPractice, setShowPractice] = useState(false);
+  const { stop: stopListening } = handsFree;
+  const closePractice = useCallback(() => {
+    setShowPractice(false);
+    stopListening();
+  }, [stopListening]);
+  // The phone's Back button leaves the panel, and practice with it.
+  useEffect(() => {
+    if (onDecoy && showPractice) closePractice();
+  }, [onDecoy, showPractice, closePractice]);
+  const lastText = handsFree.trace.find((event) => 'text' in event);
   const heardSong = queued?.handsFree ? queued : null;
   const facing = useFacing(listening || heardSong !== null);
 
@@ -83,7 +93,7 @@ export function App() {
     <>
       <DecoyStage
         style={settings.decoyStyle}
-        armed={queued !== null}
+        signal={queued ? 'ready' : listening ? 'listening' : 'idle'}
         waiting={waiting}
         covered={!onDecoy || embed !== null || (embedsHeard && turned)}
         anyTap={heardSong !== null}
@@ -100,7 +110,7 @@ export function App() {
           queued={queued}
           lastSong={lastSong}
           presets={presets}
-          covered={route === 'settings'}
+          covered={route === 'settings' || showPractice}
           onPresetsChange={setPresets}
           onQueue={(song) => {
             setQueued(song);
@@ -111,15 +121,33 @@ export function App() {
           onOpenSettings={() => openRoute('settings')}
           onClose={returnToDecoy}
           handsFree={handsFree.state}
-          lastHeard={lastHeard}
+          lastHeard={lastText && 'text' in lastText ? lastText.text : null}
           onListen={() => {
             setQueued(null);
             void loadPlayerApi().catch(() => undefined);
-            void handsFree.start();
+            void handsFree.start(false);
+          }}
+          onPractice={() => {
+            setQueued(null);
+            setShowPractice(true);
+            void handsFree.start(true);
           }}
         />
       )}
       {route === 'settings' && <SettingsDrawer settings={settings} onChange={setSettings} onClose={goBack} />}
+      {showPractice && (
+        <PracticeScreen
+          state={handsFree.state}
+          trace={handsFree.trace}
+          getLevel={handsFree.getLevel}
+          facing={facing}
+          onOpen={(song) =>
+            launch(song.target, settings.linkStrategy === 'embed' ? 'web' : settings.linkStrategy, () => undefined)
+          }
+          onRetry={() => void handsFree.start(true)}
+          onClose={closePractice}
+        />
+      )}
       {embed && <EmbedPlayer {...embed} playing onClose={closeEmbed} onFail={closeEmbedAndOpen} />}
       {embedsHeard && heardSong.target.kind === 'video' && (
         <EmbedPlayer

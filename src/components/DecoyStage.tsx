@@ -1,11 +1,12 @@
 import { useStageGestures } from '../hooks/useStageGestures';
 import type { DecoyStyle } from '../types';
 import { BlankPlayer } from './BlankPlayer';
+import type { Signal } from './HomeBar';
 import { LockScreen } from './LockScreen';
 
 interface DecoyStageProps {
   style: DecoyStyle;
-  armed: boolean;
+  signal: Signal;
   waiting: boolean;
   covered: boolean;
   anyTap: boolean;
@@ -14,14 +15,14 @@ interface DecoyStageProps {
 }
 
 /** What the spectator sees. It stays in place under the panel, so closing the panel is instant. */
-export function DecoyStage({ style, armed, waiting, covered, anyTap, onReveal, onSecret }: DecoyStageProps) {
+export function DecoyStage({ style, signal, waiting, covered, anyTap, onReveal, onSecret }: DecoyStageProps) {
   const gestures = useStageGestures({ anyTap, onReveal, onSecret });
   return (
     <main data-stage inert={covered} className="h-full touch-none bg-night" {...gestures}>
       {style === 'lock' ? (
-        <LockScreen armed={armed} />
+        <LockScreen signal={signal} />
       ) : (
-        <BlankPlayer armed={armed} waiting={waiting} onPlay={onReveal} />
+        <BlankPlayer signal={signal} waiting={waiting} onPlay={onReveal} />
       )}
     </main>
   );
